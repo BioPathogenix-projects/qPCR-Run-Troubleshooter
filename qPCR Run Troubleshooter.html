@@ -265,6 +265,9 @@ footer a{color:var(--accent);font-weight:700}
 .qt-tip .qt-hexi{width:52px;margin-bottom:16px}
 .qt-tip h3{margin:0 0 10px;font-family:var(--display);font-weight:400;font-size:22px;line-height:1.2;letter-spacing:0;text-transform:none;color:var(--navy)}
 .qt-tip p{margin:0 0 6px}
+.qt-cite{margin-top:10px!important;font-size:12.5px;line-height:1.5;color:var(--muted)}
+.qt-cite a{color:var(--accent);text-underline-offset:2px;overflow-wrap:anywhere}
+.qt-cite a:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:3px}
 .qt-tip ul{margin:0;padding-left:18px;display:grid;gap:4px}
 .qt-tip strong{color:var(--navy)}
 .qt-muted{color:var(--muted)}
@@ -325,7 +328,7 @@ footer a{color:var(--accent);font-weight:700}
 
     <div class="qt-band qt-hero">
       <div>
-        <div class="qt-kicker">BPX Technical Guide</div>
+        <div class="qt-kicker">BPX™ Technical Guide</div>
         <h1 id="qt-title">qPCR Run Troubleshooter</h1>
         <p>Don’t let PCR problems derail your experiments. Start from what you see in the run (the amplification plot, Ct values or standard curve), identify the likely cause, then apply the fix and re-run with your controls in place.</p>
         <div class="qt-pills" role="group" aria-label="Start with a category">
@@ -344,19 +347,19 @@ footer a{color:var(--accent);font-weight:700}
     <!-- Disclaimer (page 2 of the BPX qPCR Troubleshooting Guide; wording copied verbatim) -->
     <div class="qt-disc" id="disclaimer">
       <h2 class="qt-h">Disclaimer</h2>
-      <p class="qt-disc-sub">Please read before using BioPathogenix products and documentation.</p>
+      <p class="qt-disc-sub">Please read before using BioPathogenix™ products and documentation.</p>
       <div class="qt-disc-item">
         <span class="qt-hexi" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6.5c3-1 6-1 9 1 3-2 6-2 9-1v12c-3-1-6-1-9 1-3-2-6-2-9-1z"/><path d="M12 7.5v12"/><path d="M7.5 3.5v.01M7.5 5.5v1" stroke-width="2"/></svg></span>
         <div>
           <h3>Research Use Only (RUO) Notice</h3>
-          <p>Unless otherwise explicitly labeled, all products, assays, reagents, materials, and related documentation provided by BioPathogenix are designated for Research Use Only (RUO). These products are not intended for use in diagnostic procedures, clinical decision-making, therapeutic applications, or patient management unless specifically cleared or approved by applicable regulatory authorities. End users are responsible for ensuring compliance with all applicable laws and regulations.</p>
+          <p>Unless otherwise explicitly labeled, all products, assays, reagents, materials, and related documentation provided by BioPathogenix™ are designated for Research Use Only (RUO). These products are not intended for use in diagnostic procedures, clinical decision-making, therapeutic applications, or patient management unless specifically cleared or approved by applicable regulatory authorities. End users are responsible for ensuring compliance with all applicable laws and regulations.</p>
         </div>
       </div>
       <div class="qt-disc-item">
         <span class="qt-hexi" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5.5" y="5" width="13" height="16" rx="2"/><path d="M9 5V3.5h6V5"/><path d="M8.5 11l1.5 1.5 2.5-2.5M8.5 16.5l1.5 1.5 2.5-2.5M15 11.5h.5M15 17h.5"/></svg></span>
         <div>
           <h3>Regulatory Compliance Statement</h3>
-          <p>BioPathogenix operates within a Biosafety Level 2 (BSL-2) approved laboratory facility and adheres to applicable biosafety standards, laboratory best practices, and internal quality management procedures. Regulatory status may vary by product and jurisdiction. Users must independently verify regulatory classification and permitted use within their governing authority.</p>
+          <p>BioPathogenix™ operates within a Biosafety Level 2 (BSL-2) approved laboratory facility and adheres to applicable biosafety standards, laboratory best practices, and internal quality management procedures. Regulatory status may vary by product and jurisdiction. Users must independently verify regulatory classification and permitted use within their governing authority.</p>
         </div>
       </div>
       <div class="qt-disc-item">
@@ -378,7 +381,7 @@ footer a{color:var(--accent);font-weight:700}
         <span class="qt-hexi" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 3h4M11 3v7h2V3M9.5 10h5l-.6 2.5h-3.8z"/><path d="M17 20a6 6 0 0 0-4.5-8"/><path d="M5 20h14M9 17h6"/></svg></span>
         <div>
           <h3>Technical Use Statement</h3>
-          <p>Product performance depends on proper storage, validated and calibrated equipment, adherence to recommended protocols, and operator competence. BioPathogenix strongly recommends internal verification and validation studies before integration into research, commercial, or regulated workflows.</p>
+          <p>Product performance depends on proper storage, validated and calibrated equipment, adherence to recommended protocols, and operator competence. BioPathogenix™ strongly recommends internal verification and validation studies before integration into research, commercial, or regulated workflows.</p>
         </div>
       </div>
     </div>
@@ -453,7 +456,7 @@ footer a{color:var(--accent);font-weight:700}
             <tr><th scope="row"><span class="qt-kicker">Hardware</span>qPCR Plate</th><td>Use opaque white plates to eliminate cross-talk and maximize signal reflection. Improves sensitivity and well-to-well consistency.</td></tr>
             <tr><th scope="row"><span class="qt-kicker">Design</span>Amplicon Size</th><td>Target 100–150 bp for optimal reaction efficiency (near 100%). Shorter fragments promote reproducibility.</td></tr>
             <tr><th scope="row"><span class="qt-kicker">Design</span>Primer Design</th><td>Test at least two primer pairs per assay. Redundancy ensures selection of the most reliable and sensitive system.</td></tr>
-            <tr><th scope="row"><span class="qt-kicker">Validation</span>Test Primers</th><td>Validate via template dilution. Target efficiency: 90%–105%. Linearity: r &gt; 0.98. Check for specificity via melt curve.</td></tr>
+            <tr><th scope="row"><span class="qt-kicker">Validation</span>Test Primers</th><td>Validate via template dilution. Target efficiency: 90–110%. Linearity: r &gt; 0.98. Check for specificity via melt curve.</td></tr>
             <tr><th scope="row"><span class="qt-kicker">Enzymatics</span>Efficient RT</th><td>Optimize reverse transcription length and temperature to maximize yield. Verify linearity across expected RNA concentration ranges.</td></tr>
             <tr><th scope="row"><span class="qt-kicker">Reagents</span>Primer Conc.</th><td>Start with validated protocol concentrations. Adjust in 25 nM increments if optimization for rare targets is required.</td></tr>
             <tr><th scope="row"><span class="qt-kicker">Thermal</span>Annealing Temp.</th><td>Determine optimal Tm using a thermal gradient. Adjust in 2–3°C increments to maximize specificity without losing yield.</td></tr>
@@ -480,7 +483,8 @@ footer a{color:var(--accent);font-weight:700}
         <div class="qt-tip">
           <span class="qt-hexi" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6.5c3-1 6-1 9 1 3-2 6-2 9-1v12c-3-1-6-1-9 1-3-2-6-2-9-1z"/><path d="M12 7.5v12"/><path d="M7.5 3.5v.01M7.5 5.5v1" stroke-width="2"/></svg></span>
           <h3>Report to MIQE standards</h3>
-          <p>Follow the <strong>MIQE guidelines</strong> (Bustin et al. 2009) for complete experimental reporting.</p>
+          <p>Follow the <strong>MIQE 2.0 guidelines</strong> (Bustin et al. 2025) for complete experimental reporting.</p>
+          <p class="qt-cite">Bustin SA, et al. MIQE 2.0: Revision of the Minimum Information for Publication of Quantitative Real-Time PCR Experiments Guidelines. <em>Clin Chem.</em> 2025;71(6):634–651. <a href="https://doi.org/10.1093/clinchem/hvaf043" target="_blank" rel="noopener">doi:10.1093/clinchem/hvaf043</a></p>
         </div>
         <div class="qt-tip">
           <span class="qt-hexi" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 4.5a2 2 0 0 1 4 0V14a4 4 0 1 1-4 0z"/><path d="M12 10v6.5"/><path d="M16.5 6h2M16.5 9h2"/></svg></span>
@@ -539,9 +543,9 @@ footer a{color:var(--accent);font-weight:700}
       </div>
       <div class="qt-cta-bottom">
         <div>
-          <h3>Partner with BioPathogenix</h3>
-          <p>From reagents and consumables to flexible, customizable kits, BioPathogenix is an end-to-end provider for all PCR process needs.</p>
-          <p class="qt-cta-ask">Need help with a run? Contact BioPathogenix</p>
+          <h3>Partner with BioPathogenix™</h3>
+          <p>From reagents and consumables to flexible, customizable kits, BioPathogenix™ is an end-to-end provider for all PCR process needs.</p>
+          <p class="qt-cta-ask">Need help with a run? Contact BioPathogenix™</p>
           <ul class="qt-contact">
             <li><a href="tel:+18594445660"><span class="qt-hexi" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5.5 4h3.5l1.8 4.5-2.3 1.4a10.5 10.5 0 0 0 5.6 5.6l1.4-2.3 4.5 1.8v3.5a1.8 1.8 0 0 1-1.8 1.8A15.5 15.5 0 0 1 3.7 5.8 1.8 1.8 0 0 1 5.5 4z"/></svg></span><span>(859) 444-5660</span></a></li>
             <li><a href="mailto:order@biopathogenix.com"><span class="qt-hexi" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span><span>order@biopathogenix.com</span></a></li>
@@ -556,9 +560,9 @@ footer a{color:var(--accent);font-weight:700}
   </section>
 
   <footer>
-    <span><strong>BioPathogenix</strong> · <a href="https://www.biopathogenix.com" target="_blank" rel="noopener">www.BioPathogenix.com</a></span>
+    <span><strong>BioPathogenix™</strong> · <a href="https://www.biopathogenix.com" target="_blank" rel="noopener">www.BioPathogenix.com</a></span>
     <span>Questions? <span class="sel">(859) 444-5660</span> · <span class="sel">order@biopathogenix.com</span></span>
-    <span class="ruo">General guidance for research laboratories. Validate any change in your own workflow. BioPathogenix products are for Research Use Only (RUO) unless otherwise labeled.</span>
+    <span class="ruo">General guidance for research laboratories. Validate any change in your own workflow. BioPathogenix™ products are for Research Use Only (RUO) unless otherwise labeled.</span>
   </footer>
 </div>
 <div class="toast" id="toast" hidden></div>
@@ -693,7 +697,7 @@ const S={
  sol_interrun:{t:'Run-to-run variability',s:'Results shift between runs by more than 2% CV, usually from people, reagent lots or instrument drift.',c:['Operator-to-operator differences','Reagent lot variation','Instrument calibration drift'],a:['Include an inter-run calibrator (IRC) on every plate.','Standardize the protocol in a written SOP.','Use the same reagent lot within an experiment.','Calibrate the instrument on a regular schedule.'],v:{t:'amp',curves:[{ct:21,label:'run A'},{ct:23.5,cls:'bad',label:'run B',labelY:.62}]}},
  sol_bg:{t:'High background fluorescence',s:'The probe is giving off signal before amplification, usually because it isn’t quenched properly.',c:['Probe secondary structure preventing quenching','Probe design'],a:['Check probe folding with a tool such as mFold.','Keep reporter and quencher less than 30 bp apart.','For short targets, consider an LNA or MGB probe.'],v:{t:'amp',curves:[{ct:24,base:.24,plat:.55,cls:'bad'}],thr:.34}},
  sol_rox:{t:'Signal in ROX only',s:'The reference dye reads, but the target channel stays flat, so the target signal isn’t being produced or detected.',c:['Wrong probe fluorophore','Wrong detection channel in the protocol','Probe degraded by light or nucleases'],a:['Verify the probe sequence and its fluorophore and quencher.','Confirm the right channel is selected in the run protocol.','Protect probes from light.','Check expiry dates and storage (−20°C, dark).'],v:{t:'amp',curves:[{flat:true,base:.6,label:'ROX'},{flat:true,base:.04,cls:'bad',label:'target',seed:3}]}},
- sol_pass:{good:true,t:'Your run looks good',s:'Confirm it against these acceptance criteria before you report the results.',c:['Efficiency 90 to 110%','Slope −3.58 to −3.10','R² 0.98 or higher','Replicate Ct SD below 0.5'],a:['Confirm the NTC is clean and the positive control amplified at its expected Ct.','Check efficiency, slope and R² against the targets above.','Report the run following the MIQE guidelines (Bustin et al. 2009).','Store RNA at −80°C, keep master mixes on ice, and keep primers and probes at −20°C away from light.'],v:{t:'amp',curves:[{ct:21,cls:'ok'},{ct:21.2,cls:'ok'},{ct:21.4,cls:'ok'}]}}
+ sol_pass:{good:true,t:'Your run looks good',s:'Confirm it against these acceptance criteria before you report the results.',c:['Efficiency 90 to 110%','Slope −3.58 to −3.10','R² 0.98 or higher','Replicate Ct SD below 0.5'],a:['Confirm the NTC is clean and the positive control amplified at its expected Ct.','Check efficiency, slope and R² against the targets above.','Report the run following the MIQE 2.0 guidelines (Bustin et al. 2025).','Store RNA at −80°C, keep master mixes on ice, and keep primers and probes at −20°C away from light.'],v:{t:'amp',curves:[{ct:21,cls:'ok'},{ct:21.2,cls:'ok'},{ct:21.4,cls:'ok'}]}}
 };
 
 /* ---------- state + render ---------- */
